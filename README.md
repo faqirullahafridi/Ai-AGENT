@@ -22,11 +22,11 @@ ai_chat_agent/
    - CORS support for frontend communication
 
 2. **Frontend (HTML/CSS/JS)**:
-   - Responsive chat interface
+   - Simplified ChatGPT-like interface
+   - Responsive chat design
    - Message display for user and AI
    - Send messages via button or Enter key
-   - Clear chat history functionality
-   - View chat history
+   - Example prompts for quick start
 
 ## Setup Instructions
 
@@ -53,13 +53,13 @@ ai_chat_agent/
    python app.py
    ```
    
-   The backend will be available at `http://localhost:5000`
+   The backend will be available at `http://localhost:5003`
 
 ### Frontend Setup
 
 1. Open `frontend/index.html` in a web browser
 
-2. The frontend will communicate with the backend at `http://localhost:5000`
+2. The frontend will communicate with the backend at `http://localhost:5003`
 
 ## API Endpoints
 
